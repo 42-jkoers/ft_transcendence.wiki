@@ -23,9 +23,8 @@ Guards have a `single` responsibility. They determine whether a given `request` 
 
 ## Implementation
 ### Strategy and Guards
-In this project, we choose [`passport-oauth2`](http://www.passportjs.org/packages/passport-oauth2/) strategy.\
-See this [document](https://docs.nestjs.com/security/authentication#implementing-passport-strategies) for basic implementation.\
-We have 2 guards:
+In this project, we choose [`passport-oauth2`](http://www.passportjs.org/packages/passport-oauth2/) strategy. See this [document](https://docs.nestjs.com/security/authentication#implementing-passport-strategies) for basic implementation.\
+We have setup 2 guards:
 * `OAuthGuard` is built for initial `42 intra` login.
 * `AuthenticatedGuarad` is built for a user's logged-in state, which can be applied to any `route handler` that needs a user to be logged-in.
 
