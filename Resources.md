@@ -1,10 +1,9 @@
 # General
--
--
+- [NestJs: a fundamental tutorial to create a simple api](https://www.youtube.com/watch?v=GHTA143_b-s&ab_channel=freeCodeCamp.org)
 
 # User
--
--
+- [Database: basic tutorial to connect backend with postgres](https://wanago.io/2020/05/18/api-nestjs-postgresql-typeorm/)
+- [OAuth: tutorial to set up the OAuth flow (with Discord OAuth as example)](https://www.youtube.com/watch?v=vGafqCNCCSs)
 
 # Chat
 - [Websockets: simple overview](https://sookocheff.com/post/networking/how-do-websockets-work/) 
