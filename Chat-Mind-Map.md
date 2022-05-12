@@ -26,9 +26,5 @@ additional components ideas: ChatBox, ChatListing, ChatAdmin, CreateChat
 
 
 
-
-
-
-
 > mainly for teammates working together on chat, may be deleted later
 
