@@ -3,3 +3,4 @@
 # used libraries:
 ## otplib
 ## qrcode
+## JSON Web Tokens (JWT)
