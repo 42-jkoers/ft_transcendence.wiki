@@ -1,5 +1,9 @@
 # General
 - [NestJs: a fundamental tutorial to create a simple api](https://www.youtube.com/watch?v=GHTA143_b-s&ab_channel=freeCodeCamp.org)
+ 
+  ### DB and ORM
+  - [How to build SQL queries with TypeORM](https://orkhan.gitbook.io/typeorm/docs/select-query-builder#what-is-querybuilder)
+
 
 # User
 - [Database: basic tutorial to connect backend with postgres](https://wanago.io/2020/05/18/api-nestjs-postgresql-typeorm/)
