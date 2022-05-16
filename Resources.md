@@ -13,6 +13,13 @@
 - [Websockets: simple overview](https://sookocheff.com/post/networking/how-do-websockets-work/) 
 - [Websockets: deep dive](https://ably.com/topic/websockets)
 - [NestJS & websockets: basic video tutorial](https://www.youtube.com/playlist?list=PLBHzlq7ILbsaL1sZxJIxrc4ofSPAMSTzr)
-- [Socket.IO: basics](https://socket.io/docs/v4/)
+
+  ### Socket.IO
+  - [Socket.IO: basics](https://socket.io/docs/v4/)
+
+  ### client-side interacting with server-side
+  - [Understanding Cross-Origin Resource Sharing](https://levelup.gitconnected.com/understanding-cross-origin-resource-sharing-cors-e54e403623eb)
+  - [Handling CORS in Socket.IO](https://socket.io/docs/v3/handling-cors/)
+  - [withCredentials flag](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/withCredentials)
 
 # Game
