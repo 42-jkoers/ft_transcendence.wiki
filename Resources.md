@@ -1,3 +1,8 @@
+# Guidelines and best practices
+- [Vue Style Guilde](https://vuejs.org/style-guide/)
+- [Best Practices for Writing Vue Apps — Component Naming and Organization](https://medium.com/swlh/best-practices-for-writing-vue-apps-component-naming-and-organization-6c1593a251a0)
+- [Awesome NestJS](https://github.com/nestjs/awesome-nestjs)
+
 # General
 - [NestJs: a fundamental tutorial to create a simple api](https://www.youtube.com/watch?v=GHTA143_b-s&ab_channel=freeCodeCamp.org)
  
