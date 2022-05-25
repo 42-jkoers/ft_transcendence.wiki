@@ -8,7 +8,8 @@
  
   ### DB and ORM
   - [How to build SQL queries with TypeORM](https://orkhan.gitbook.io/typeorm/docs/select-query-builder#what-is-querybuilder)
-- [How to Interact With an API from a Vue.js]
+  
+  ### Communication between front-end and back-end
   - [client-server communication](https://vue-community.org/guide/ecosystem/client-server-communication.html#firebase)
   - [auth, routing](https://medium.com/js-dojo/vue-js-app-in-real-world-components-best-practices-consuming-apis-auth-routing-f02a0358971a)
 
