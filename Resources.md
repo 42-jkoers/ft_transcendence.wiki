@@ -8,11 +8,15 @@
  
   ### DB and ORM
   - [How to build SQL queries with TypeORM](https://orkhan.gitbook.io/typeorm/docs/select-query-builder#what-is-querybuilder)
+- [How to Interact With an API from a Vue.js]
+  - [client-server communication](https://vue-community.org/guide/ecosystem/client-server-communication.html#firebase)
+  - [auth, routing](https://medium.com/js-dojo/vue-js-app-in-real-world-components-best-practices-consuming-apis-auth-routing-f02a0358971a)
 
 
 # User
 - [Database: basic tutorial to connect backend with postgres](https://wanago.io/2020/05/18/api-nestjs-postgresql-typeorm/)
 - [OAuth: tutorial to set up the OAuth flow (with Discord OAuth as example)](https://www.youtube.com/watch?v=vGafqCNCCSs)
+
 
 # Chat
 - [Websockets: simple overview](https://sookocheff.com/post/networking/how-do-websockets-work/) 
