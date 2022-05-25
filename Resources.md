@@ -5,19 +5,20 @@
 
 # General
 - [NestJs: a fundamental tutorial to create a simple api](https://www.youtube.com/watch?v=GHTA143_b-s&ab_channel=freeCodeCamp.org)
+
+  ### Linting
+  - [Why You Should Use ESLint, Prettier & EditorConfig](https://blog.theodo.com/2019/08/why-you-should-use-eslint-prettier-and-editorconfig-together/)
+  - [Set up ESlint, Prettier & EditorConfig without conflicts](https://blog.theodo.com/2019/08/empower-your-dev-environment-with-eslint-prettier-and-editorconfig-with-no-conflicts/)
+  - [ESLint Configuration Files](https://eslint.org/docs/user-guide/configuring/configuration-files#using-configuration-files)
+  - [eslint-plugin-prettier description](https://github.com/prettier/eslint-plugin-prettier#options)
  
   ### DB and ORM
   - [How to build SQL queries with TypeORM](https://orkhan.gitbook.io/typeorm/docs/select-query-builder#what-is-querybuilder)
-  
-  ### Communication between front-end and back-end
-  - [client-server communication](https://vue-community.org/guide/ecosystem/client-server-communication.html#firebase)
-  - [auth, routing](https://medium.com/js-dojo/vue-js-app-in-real-world-components-best-practices-consuming-apis-auth-routing-f02a0358971a)
 
 
 # User
 - [Database: basic tutorial to connect backend with postgres](https://wanago.io/2020/05/18/api-nestjs-postgresql-typeorm/)
 - [OAuth: tutorial to set up the OAuth flow (with Discord OAuth as example)](https://www.youtube.com/watch?v=vGafqCNCCSs)
-
 
 # Chat
 - [Websockets: simple overview](https://sookocheff.com/post/networking/how-do-websockets-work/) 
