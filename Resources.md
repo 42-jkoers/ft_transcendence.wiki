@@ -15,6 +15,9 @@
   ### DB and ORM
   - [How to build SQL queries with TypeORM](https://orkhan.gitbook.io/typeorm/docs/select-query-builder#what-is-querybuilder)
 
+  ### Input Validation
+  - [Input Validation: Client-Side & Server-Side Cybersecurity Deterrent](https://www.securecoding.com/blog/input-validation/#Input_Validation)
+
 
 # User
 - [Database: basic tutorial to connect backend with postgres](https://wanago.io/2020/05/18/api-nestjs-postgresql-typeorm/)
