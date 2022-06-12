@@ -5,7 +5,9 @@
 
 # General
 - [NestJs: a fundamental tutorial to create a simple api](https://www.youtube.com/watch?v=GHTA143_b-s&ab_channel=freeCodeCamp.org)
-- [10 Things Every Nest.js Developer Should Know](https://javascript.plainenglish.io/10-things-every-nest-js-developer-should-know-911dec32f66a)
+  ### NestJS
+   - [10 Things Every Nest.js Developer Should Know](https://javascript.plainenglish.io/10-things-every-nest-js-developer-should-know-911dec32f66a)
+   - [Serialization: how to pass data back to user](https://docs.nestjs.com/techniques/serialization)
 
   ### Linting
   - [Why You Should Use ESLint, Prettier & EditorConfig](https://blog.theodo.com/2019/08/why-you-should-use-eslint-prettier-and-editorconfig-together/)
