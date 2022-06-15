@@ -3,6 +3,8 @@
 - [Best Practices for Writing Vue Apps — Component Naming and Organization](https://medium.com/swlh/best-practices-for-writing-vue-apps-component-naming-and-organization-6c1593a251a0)
 - [Awesome NestJS](https://github.com/nestjs/awesome-nestjs)
 
+# Remove Sensitive Data from GitHub
+- [Removing Sensitive Data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
 # General
 - [NestJs: a fundamental tutorial to create a simple api](https://www.youtube.com/watch?v=GHTA143_b-s&ab_channel=freeCodeCamp.org)
   ### NestJS
