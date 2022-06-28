@@ -16,3 +16,4 @@ to serve the generated url to the user in a QR code
 * set up endpoint (two-factor-auth/turn-on), enable user to turn on two-factor auth and update isTwoFactorAuthEnabled boolean in database
 
 ## step 3: set up final logic on login with two-factor authentication
+* first go through login (OAuth), then go through the post request to validate the 2f validation code. 
