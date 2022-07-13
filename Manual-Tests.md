@@ -9,6 +9,11 @@
 * error protected w/password: not being able to create protected rooms
 * minor issue protected w/password: clicking the view icon in password part deletes the input
 
+### leaving chat
+* passed: leaving a private chat immediately removes it from users room list
+* passed: leaving a public chat results in showing the join button
+* passed: leaving a public chat as the last user removes the room from the room list
+
 ### adding users
 * passed: anyone can add anyone (user role plays no role in this - subject says nothing)
 * passed: immediately becomes visible to user that has been added (on all connected sockets), if you try to add user thats already in it throws an error
