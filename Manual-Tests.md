@@ -5,9 +5,9 @@
 
 ### general
 * passed: private rooms are invisible to non-members
-* minor issue: Chat Room List had an order to list user's room on top and other public rooms below. Now, it's mixed.
-* error protected w/password: not being able to create protected rooms
-* minor issue protected w/password: clicking the view icon in password part deletes the input
+* [ ] minor issue: Chat Room List had an order to list user's room on top and other public rooms below. Now, it's mixed.
+* [x] **fixed** error protected w/password: not being able to create protected rooms
+* [ ] minor issue protected w/password: clicking the view icon in password part deletes the input
 
 ### joining the chat
 * passed: join button for public room works, user can join a room with password, leaving and joining again works,
@@ -20,8 +20,8 @@
 ### adding users
 * passed: anyone can add anyone (user role plays no role in this - subject says nothing)
 * passed: immediately becomes visible to user that has been added (on all connected sockets), if you try to add user thats already in it throws an error
-* minor issue: user can add other users without joining the chat (subject says nothing so it should be fine)
-* minor issue: once you add user to room, add users list does not say already in room immediately, you need click once more to make that feature visible. this is definitely not a priority. writing just for documenting purposes
+* [ ] minor issue: user can add other users without joining the chat (subject says nothing so it should be fine)
+* [ ] minor issue: once you add user to room, add users list does not say already in room immediately, you need click once more to make that feature visible. this is definitely not a priority. writing just for documenting purposes
 
 ## Send DM tests
 * passed: message button on user card creates DM, user is able to send messages, DM appears on the other user side and other user receives msg immediately and is able to respond
@@ -32,13 +32,13 @@
 * passed: normal room msgs are still visible
 * passed: throws error when blocking second time
 * passed: unblock button appears on DM chat, when unblocked the users can send msgs again
-* minor issue: The message "You cannot send messages to 'user'" only appears after refreshing the page but anyways blocked user is not able to send msgs even though input field is still visible
-* minor issue: the blocked user still has all chat history, the user who blocked only has recent msgs starting from unblocking
-* minor issue: unblock button does not appear on another connection of same user but neither blocked nor the one who blocked are able to send msgs, after refreshing the page unblock appears correctly
+* [ ] minor issue: The message "You cannot send messages to 'user'" only appears after refreshing the page but anyways blocked user is not able to send msgs even though input field is still visible
+* [ ] minor issue: the blocked user still has all chat history, the user who blocked only has recent msgs starting from unblocking
+* [ ] minor issue: unblock button does not appear on another connection of same user but neither blocked nor the one who blocked are able to send msgs, after refreshing the page unblock appears correctly
 
 ## Channel owner/administrator tests
 ### owner: set, change, and remove password [edit privacy]
-* error:  user cannot remove the password. backend throws a bad request exception.
+* [x] **fixed** error:  user cannot remove the password. backend throws a bad request exception.
 * passed: edit privacy is invisible to non-owners
 * passed: owner can edit privacy and set/change a password
 
