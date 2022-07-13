@@ -28,7 +28,11 @@
 * passed: leave chat button is disabled so no funny room name if someone tries to leave chat
 
 ## Block users tests
-### see no more messages from them
+* passed: see no more DM messages from blocked users
+* passed: normal room msgs are still visible
+* passed: throws error when blocking second time
+* passed: unblock button appears on DM chat, when unblocked the users can send msgs again
+* minor issue: the blocked user still has all chat history, the user who blocked only has recent msgs starting from unblocking
 
 ## Channel owner/administrator tests
 ### owner: set, change, and remove password [edit privacy]
