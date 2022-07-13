@@ -2,14 +2,11 @@
 ## Create channels tests
 ### channel name
 * passed: non latin characters, only _ name, not starting with Latin char, empty space before name, no space in-between, no space at the end, fixed room name length
-### public
+### general
+* passed: private rooms are invisible to non-members
 * minor issue: Chat Room List had an order to list user's room on top and other public rooms below. Now, it's mixed.
-### private
-* passed: invisible to non-members
-
-### protected w/password
-* error: not being able to create protected rooms
-* minor issue: clicking the view icon in password part deletes the input
+* error protected w/password: not being able to create protected rooms
+* minor issue protected w/password: clicking the view icon in password part deletes the input
 
 ### adding users
 * passed: anyone can add anyone (user role plays no role in this - subject says nothing)
