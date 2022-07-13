@@ -2,6 +2,7 @@
 ## Create channels tests
 ### channel name
 * passed: non latin characters, only _ name, not starting with Latin char, empty space before name, no space in-between, no space at the end, fixed room name length
+
 ### general
 * passed: private rooms are invisible to non-members
 * minor issue: Chat Room List had an order to list user's room on top and other public rooms below. Now, it's mixed.
