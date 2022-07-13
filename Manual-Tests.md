@@ -25,6 +25,8 @@
 ***
 
 ## Send DM tests
+* passed: message button on user card creates DM, user is able to send messages, DM appears on the other user side and other user receives msg immediately and is able to respond
+* passed: leave chat button is disabled so no funny room name if someone tries to leave chat
 
 ***
 
