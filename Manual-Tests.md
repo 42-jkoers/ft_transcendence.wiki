@@ -1,10 +1,12 @@
 # Chat
 ## Create channels tests
 ### channel name
-* non latin characters, only _ name, not starting with Latin char, empty space before name, no space in-between, no space at the end, fixed room name length
+* passed: non latin characters, only _ name, not starting with Latin char, empty space before name, no space in-between, no space at the end, fixed room name length
 ### public
 ### private
 ### protected w/password
+* error: not being able to create protected rooms
+* minor issue: clicking the view icon in password part deletes the input
 
 ***
 
