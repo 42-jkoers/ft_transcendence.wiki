@@ -49,6 +49,7 @@
 ### administrator: ban or mute user for a limited time
 * passed: upon being banned, you get a notification and room disappears from your list
 * question mark: upon being banned, user loses its role status
+* [] minor issue: if a admin bans the owner, no one can change the password for a protected room anymore
 
 ## Invite other users to Pong Game through chat
 
