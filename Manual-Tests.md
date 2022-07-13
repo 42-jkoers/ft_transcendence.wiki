@@ -5,6 +5,8 @@
 ### public
 * minor issue: Chat Room List had an order to list user's room on top and other public rooms below. Now, it's mixed.
 ### private
+* passed: invisible to non-members, immediately becomes visible to user that has been added (on all connected sockets), if you try to add user thats already in it throws an error
+* minor issue: once you add user to room, add users list does not say already in room immediately, you need click once more to make that feature visible. this is definitely not a priority. writing just for documenting purposes
 ### protected w/password
 * error: not being able to create protected rooms
 * minor issue: clicking the view icon in password part deletes the input
