@@ -22,18 +22,13 @@
 * passed: immediately becomes visible to user that has been added (on all connected sockets), if you try to add user thats already in it throws an error
 * minor issue: user can add other users without joining the chat (subject says nothing so it should be fine)
 * minor issue: once you add user to room, add users list does not say already in room immediately, you need click once more to make that feature visible. this is definitely not a priority. writing just for documenting purposes
-***
 
 ## Send DM tests
 * passed: message button on user card creates DM, user is able to send messages, DM appears on the other user side and other user receives msg immediately and is able to respond
 * passed: leave chat button is disabled so no funny room name if someone tries to leave chat
 
-***
-
 ## Block users tests
 ### see no more messages from them
-
-***
 
 ## Channel owner/administrator tests
 ### owner: set, change, and remove password [edit privacy]
@@ -44,11 +39,7 @@
 ### owner: set other users as administrator
 ### administrator: ban or mute user for a limited time
 
-***
-
 ## Invite other users to Pong Game through chat
-
-***
 
 ## Access other users' profiles through chat
 * passed: user card appears on right click, no message button for self, view profile button works
