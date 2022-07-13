@@ -3,6 +3,7 @@
 ### channel name
 * passed: non latin characters, only _ name, not starting with Latin char, empty space before name, no space in-between, no space at the end, fixed room name length
 ### public
+* minor issue: Chat Room List had an order to list user's room on top and other public rooms below. Now, it's mixed.
 ### private
 ### protected w/password
 * error: not being able to create protected rooms
