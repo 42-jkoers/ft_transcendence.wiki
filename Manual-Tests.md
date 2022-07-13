@@ -35,8 +35,10 @@
 
 ## Channel owner/administrator tests
 ### owner: set, change, and remove password [edit privacy]
-* error:  I cannot remove the password. In backend, I receive a bad request exception.
-* passed: invisible to non-owners, owner can edit privacy and set/change a password
+* error:  user cannot remove the password. backend throws a bad request exception.
+* passed: edit privacy is invisible to non-owners
+* passed: owner can edit privacy and set/change a password
+
 ### owner: set other users as administrator
 ### administrator: ban or mute user for a limited time
 
