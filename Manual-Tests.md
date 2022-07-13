@@ -9,10 +9,6 @@
 * error protected w/password: not being able to create protected rooms
 * minor issue protected w/password: clicking the view icon in password part deletes the input
 
-### edit privacy 
-* error:  I cannot remove the password. In backend, I receive a bad request exception.
-* passed: invisible to non-owners, owner can edit privacy and set/change a password, 
-
 ### joining the chat
 * passed: join button for public room works, user can join a room with password, leaving and joining again works,
 
@@ -38,7 +34,9 @@
 ***
 
 ## Channel owner/administrator tests
-### owner: set, change, and remove password
+### owner: set, change, and remove password [edit privacy]
+* error:  I cannot remove the password. In backend, I receive a bad request exception.
+* passed: invisible to non-owners, owner can edit privacy and set/change a password
 ### owner: set other users as administrator
 ### administrator: ban or mute user for a limited time
 
