@@ -49,7 +49,9 @@
 ***
 
 ## Access other users' profiles through chat
-# 
+* passed: user card appears on right click, no message button for self, view profile button works
+* passed: when another user becomes friend, online-offline icon appears on user card
+* passed: message button works, creates a dm
 
 # User
 ## Login
