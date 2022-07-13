@@ -66,8 +66,8 @@
 * passed: o upload an avatar, if not default avatar exists
 * [ ] minor issue: after saving profile changes, the website does not direct you to your profile, the edit page remains open.
 * passed: add other users as friends and see their current status (online, offline, in a game, and so forth)
-* stats (wins and losses, ladder level, achievements, and so forth)
-* Each user should have a Match History including 1v1 games, ladder, and anything else useful. Anyone who is logged in should be able to consult it.
+* ? to be added stats (wins and losses, ladder level, achievements, and so forth)
+* ? to be added Each user should have a Match History including 1v1 games, ladder, and anything else useful. Anyone who is logged in should be able to consult it.
 
 
 # Minor notes 
