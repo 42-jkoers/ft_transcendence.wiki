@@ -32,7 +32,7 @@
 * passed: normal room msgs are still visible
 * passed: throws error when blocking second time
 * passed: unblock button appears on DM chat, when unblocked the users can send msgs again
-* minor issue: You cannot send messages to 'user' only appears after refreshing the page but anyways blocked user is not able to send msgs even though input field is still visible
+* minor issue: The message "You cannot send messages to 'user'" only appears after refreshing the page but anyways blocked user is not able to send msgs even though input field is still visible
 * minor issue: the blocked user still has all chat history, the user who blocked only has recent msgs starting from unblocking
 * minor issue: unblock button does not appear on another connection of same user but neither blocked nor the one who blocked are able to send msgs, after refreshing the page unblock appears correctly
 
