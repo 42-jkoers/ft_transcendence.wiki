@@ -11,7 +11,11 @@
 
 ### edit privacy 
 * error:  I cannot remove the password. In backend, I receive a bad request exception.
-* passed: invisible to non-owners, when owner edits privacy 
+* passed: invisible to non-owners, owner can edit privacy and set/change a password, 
+
+### joining the chat
+* passed: join button for public room works, user can join a room with password, leaving and joining again works,
+
 ### leaving chat
 * passed: leaving a private chat immediately removes it from users room list
 * passed: leaving a public chat results in showing the join button
