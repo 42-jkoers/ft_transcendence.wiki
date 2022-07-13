@@ -9,6 +9,9 @@
 * error protected w/password: not being able to create protected rooms
 * minor issue protected w/password: clicking the view icon in password part deletes the input
 
+### edit privacy 
+* error:  I cannot remove the password. In backend, I receive a bad request exception.
+* passed: invisible to non-owners, when owner edits privacy 
 ### leaving chat
 * passed: leaving a private chat immediately removes it from users room list
 * passed: leaving a public chat results in showing the join button
