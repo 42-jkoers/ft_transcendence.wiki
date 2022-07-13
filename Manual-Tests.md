@@ -60,7 +60,10 @@
 * passed: message button works, creates a dm
 
 # User
-## Login
+* OAuth system of 42 intranet works
+* passed: choose a unique name
+* passed: o upload an avatar, if not default avatar exists
+* [ ] minor issue: after saving profile changes, the website does not direct you to your profile, the edit page remains open.
 
 
 # Minor notes 
