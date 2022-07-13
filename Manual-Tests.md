@@ -43,7 +43,12 @@
 * passed: owner can edit privacy and set/change a password
 
 ### owner: set other users as administrator
+* passed: only owner can set admins
+* passed: once admin is set, the admin immediately sees the ban/mute options on right click
+
 ### administrator: ban or mute user for a limited time
+* passed: upon being banned, you get a notification and room disappears from your list
+* question mark: upon being banned, user loses its role status
 
 ## Invite other users to Pong Game through chat
 
