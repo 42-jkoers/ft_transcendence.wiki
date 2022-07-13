@@ -12,8 +12,8 @@
 * minor issue: clicking the view icon in password part deletes the input
 
 ### adding users
-* anyone can add anyone (user role plays no role in this - subject says nothing)
-* immediately becomes visible to user that has been added (on all connected sockets), if you try to add user thats already in it throws an error
+* passed: anyone can add anyone (user role plays no role in this - subject says nothing)
+* passed: immediately becomes visible to user that has been added (on all connected sockets), if you try to add user thats already in it throws an error
 * minor issue: user can add other users without joining the chat (subject says nothing so it should be fine)
 * minor issue: once you add user to room, add users list does not say already in room immediately, you need click once more to make that feature visible. this is definitely not a priority. writing just for documenting purposes
 ***
